@@ -1,0 +1,107 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+    margin: 0;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-top: 20px;
+}
+
+.tagline {
+    color: gray;
+    font-size: 14px;
+}
+
+form {
+    margin: 20px;
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 15px;
+    background: linear-gradient(to right, #28a745, #218838);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+ul {
+    width: 60%;
+    margin: auto;
+    padding: 0;
+}
+
+li {
+    margin: 12px;
+    padding: 15px;
+    background: white;
+    list-style: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.urgent {
+    border-left: 6px solid red;
+    background: #ffe5e5;
+}
+
+.urgent::before {
+    content: "🔥 URGENT ";
+    font-weight: bold;
+    color: red;
+}
+
+.small {
+    font-size: 12px;
+    color: gray;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.dashboard {
+    margin: 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 10px;
+    background: #2c3e50;
+    color: white;
+}
+#zoneAlert{
+background:#ffe0e0;
+color:red;
+padding:12px;
+margin:20px auto;
+width:60%;
+border-radius:10px;
+font-weight:bold;
+}
+
+.statsBox{
+background:white;
+width:60%;
+margin:auto;
+padding:15px;
+border-radius:12px;
+box-shadow:0 4px 8px rgba(0,0,0,.1);
+}

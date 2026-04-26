@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HelpLink - Smart Resource Allocation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>HelpLink 🚀</h1>
+<p class="tagline">Smart community-driven help system</p>
+
+<h3>Request Help</h3>
+
+<form id="requestForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="text" id="location" placeholder="Location" required>
+
+<select id="disaster">
+<option>Flood</option>
+<option>Earthquake</option>
+<option>Pandemic</option>
+<option>Fire</option>
+</select>
+
+<select id="need">
+<option>Food</option>
+<option>Medicine</option>
+<option>Clothes</option>
+<option>Shelter</option>
+</select>
+
+<select id="priority">
+<option>Normal</option>
+<option>Urgent</option>
+</select>
+
+<input
+type="text"
+id="description"
+placeholder="Describe your problem (damage, severity, people affected)"
+>
+
+<button type="submit">Submit Request</button>
+
+</form>
+
+<button onclick="findNearby()">
+Find Nearby Volunteers
+</button>
+
+<p id="nearbyResult"></p>
+
+
+<h4 class="dashboard">
+Total: <span id="count">0</span> |
+Pending: <span id="pending">0</span> |
+Completed: <span id="completed">0</span> |
+Urgent: <span id="urgentCount">0</span>
+</h4>
+
+<div id="zoneAlert"></div>
+
+
+<div class="statsBox">
+<p>Available Volunteers: <span id="volunteers">12</span></p>
+<p>Food Requests: <span id="foodCount">0</span></p>
+<p>Medical Requests: <span id="medicalCount">0</span></p>
+<p>Shelter Requests: <span id="shelterCount">0</span></p>
+
+<p>Food Kits Available: 20</p>
+<p>Medical Kits: 8</p>
+<p>Shelter Beds: 14</p>
+</div>
+
+
+<h3>🔥 Urgent Requests</h3>
+<ul id="urgentList"></ul>
+
+<h3>All Requests</h3>
+<ul id="requestList"></ul>
+
+
+<h3>Disaster Response Map</h3>
+
+<iframe
+id="mapFrame"
+width="600"
+height="350"
+style="border:0"
+loading="lazy"
+allowfullscreen
+src="https://maps.google.com/maps?q=India&output=embed">
+</iframe>
+
+<br><br>
+
+<button onclick="alert('SOS sent to relief team!')">
+🚨 Emergency SOS
+</button>
+
+<footer>
+<p>Built for Hackathon 🚀 | HelpLink</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
